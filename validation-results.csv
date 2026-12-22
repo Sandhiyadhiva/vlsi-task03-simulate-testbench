@@ -1,0 +1,10 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V1,Power-up before first clock edge,x,x,PASS,sim-log.txt
+V2,First reset edge clears output,0,0,PASS,sim-log.txt
+V3,Normal input (0 1 1 1),1,1,PASS,sim-log.txt
+V4,Enable low clears output,0,0,PASS,sim-log.txt
+V5,Reset priority (1 1 1 1),0,0,PASS,sim-log.txt
+V6a,Reset between edges does not change q,1,1,PASS,sim-log.txt
+V6b,Reset takes effect on next clock edge,0,0,PASS,sim-log.txt
+V7,Invalid input (input_b = X) shows X,x,x,PASS,sim-log.txt
+V8,Recovers after valid input returns,1,1,PASS,sim-log.txt
